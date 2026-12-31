@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.Kai6Iu/sec-edgar-crypto-finance-mcp",
+  "description": "US SEC EDGAR XBRL Financials, Multi-Exchange Crypto Arbitrage & ECB FX/IBAN MCP Server",
+  "repository": {
+    "url": "https://github.com/Kai6Iu/sec-edgar-crypto-finance-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://kai6iu-api-directory.pages.dev/mcp/finance"
+    }
+  ]
+}
