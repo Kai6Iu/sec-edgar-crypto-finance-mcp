@@ -1,12 +1,14 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Kai6Iu/sec-edgar-crypto-finance-mcp",
-  "description": "US SEC EDGAR XBRL Financials, Multi-Exchange Crypto Arbitrage & ECB FX/IBAN MCP Server",
+  "title": "SEC EDGAR XBRL, Crypto Arbitrage & ECB FX MCP",
+  "description": "Live US SEC EDGAR 10-K/XBRL financials, Kraken/Coinbase crypto spreads, ECB FX & IBAN Mod-97.",
   "repository": {
     "url": "https://github.com/Kai6Iu/sec-edgar-crypto-finance-mcp",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "websiteUrl": "https://kai6iu-finance-data-hub.pages.dev/",
   "remotes": [
     {
       "type": "streamable-http",
