@@ -65,3 +65,12 @@ MIT License.
   }
 }
 ```
+
+## Verified on Glama & MCP Inspector
+
+[![sec-edgar-crypto-finance-mcp MCP connector](https://glama.ai/mcp/connectors/io.github.Kai6Iu/sec-edgar-crypto-finance-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Kai6Iu/sec-edgar-crypto-finance-mcp)
+
+Try this server directly on [Glama MCP Connector](https://glama.ai/mcp/connectors/io.github.Kai6Iu/sec-edgar-crypto-finance-mcp) to:
+- browse all available tools and check the live quality score
+- test the server online using [MCP Inspector](https://glama.ai/mcp/inspector)
+- **Glama Server Listing**: [View on Glama](https://glama.ai/mcp/servers/Kai6Iu/sec-edgar-crypto-finance-mcp)
